@@ -76,9 +76,7 @@ if [ "${#SKILLS[@]}" -eq 0 ]; then
 fi
 
 # 2. 目标 Agent 目录列表 (目标路径, 标识名)
-# 与 CortexOS 的 registry/skill-runtimes.json 对齐：九个运行时全覆盖。
-# 此前只装四处，导致 CS 里 cursor/opencode/dsh/hermes 缺 skill —— 本仓是技能真源，
-# 必须保证「装一次，所有 Agent 都有」，不能靠每个 Agent 各自补。
+# 每个运行时均链接到本仓的 skills 目录。
 TARGET_AGENTS=(
   "${HOME}/.agents/skills|全局标准中心 (~/.agents/skills)"
   "${HOME}/.claude/skills|Claude Code (~/.claude/skills)"

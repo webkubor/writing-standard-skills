@@ -13,7 +13,7 @@
 - 新增架构层 `identity/dialogue-foundations.md`：非暴力沟通、Grice 合作原则、言语行为理论三套框架及叠加顺序；内核只保留三行压缩操作口，`install.sh` 挂载后盾文档供按需查阅。
 - 新增 `examples/scenarios.md`：14 个真实场景的成品回复，每条标出背后用的框架；客诉、接梗、反驳等按对话红线与底层框架修正过。
 - README 重写：补 `assets/hero.svg` 三层结构图、场景样例、四端接入说明；链接全部指向真实文件。
-- `install.sh` 安装目标补齐到 CortexOS 认可的九个运行时（增加 Cursor / OpenCode / DSH / Magpie / Hermes），并覆盖 `~/.hermes/profiles/*/skills` 下每个 profile；修复 `cs skill install --list` 显示已装、实际缺 3 个 skill 的漂移。修复后九端实测各 19/19。
+- `install.sh` 安装目标补齐到 九个运行时（增加 Cursor / OpenCode / DSH / Magpie / Hermes），并覆盖 `~/.hermes/profiles/*/skills` 下每个 profile；修复部分目录缺少 3 个 skill 的问题。修复后九端实测各 19/19。
 - 新增远程安装器 `install-remote.sh` 与清单 `skills-manifest.json`：服务器无本地源码，安装只走 GitHub 链接 clone 到绝对缓存目录再装，先校验清单齐全。README 补远程一行安装命令。
 - 新增 `scripts/check-version.mjs`（`npm run check:version` / `:remote`）：核对仓版本、清单版本、19 个 skill 的 version 与目录一致性；`--remote` 比较远端清单并给升级提示（网络失败 fail-soft）。`install.sh` 装完自动跑一遍。
 
