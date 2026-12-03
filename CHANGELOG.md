@@ -18,6 +18,7 @@
 - 新增 `scripts/check-version.mjs`（`npm run check:version` / `:remote`）：核对仓版本、清单版本、19 个 skill 的 version 与目录一致性；`--remote` 比较远端清单并给升级提示（网络失败 fail-soft）。`install.sh` 装完自动跑一遍。
 
 ### 文档同步
+- `task-reporting` 新增规则「外部系统的状态先翻成『谁还没做什么』」：技术标识只作括号佐证，需要转告时给可转发原话；配真实反例（同一轮三次只报容器版本号，用户多花一轮追问）与正例，自检清单同步加一条。
 - `README.md` 补「两层结构：常驻身份 + 按需技能」；`AGENTS.md` 补内核维护约定；`llms.txt` 补 `identity/` 导览。
 
 ### 缺陷修复
