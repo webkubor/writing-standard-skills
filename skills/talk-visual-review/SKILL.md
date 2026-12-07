@@ -24,14 +24,7 @@ metadata:
 
 ## 主检查：内容是否被切
 
-facet 项目直接跑现成脚本：
-
-```bash
-node scripts/check-slide-overflow.mjs dist-share/<slug>/talk.html
-node scripts/check-slide-overflow.mjs https://share.webkubor.online/<slug>/talk --size 1920x1080
-```
-
-非 facet 项目，核心测量逻辑（在任意 CDP 浏览器里 evaluate 即可）：
+项目自带溢出检测脚本时优先跑仓内脚本；通用演讲页可在任意 CDP 浏览器里直接执行核心测量逻辑：
 
 ```js
 () => {

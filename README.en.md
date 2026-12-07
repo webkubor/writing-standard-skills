@@ -95,10 +95,10 @@ Expression splits into four layers. This repo owns only the first; the rest live
 
 | What to say | What it looks like | How it's spoken | Where you write |
 |---|---|---|---|
-| **writing-standard-skills** | [facet](https://github.com/webkubor/facet) | [voxflow](https://github.com/webkubor/voxflow) | [typora-Bloom-theme](https://github.com/webkubor/typora-Bloom-theme) |
+| **writing-standard-skills** | Target layout / design system | [voxflow](https://github.com/webkubor/voxflow) | [typora-Bloom-theme](https://github.com/webkubor/typora-Bloom-theme) |
 | structure · tone · attribution | type scale · whitespace · pagination · rendering | voice design · stage presence · pacing | editor environment |
 
-Quick ownership test: "what should I say, in what order, will this offend?" → this repo. "How big a font, how much whitespace?" → facet. "How do I deliver this line?" → voxflow. Full breakdown in [BOUNDARY.md](BOUNDARY.md).
+Quick ownership test: "what should I say, in what order, will this offend?" → this repo. "How big a font, how much whitespace?" → your layout / design system (out of scope here). "How do I deliver this line?" → voxflow. Full breakdown in [BOUNDARY.md](BOUNDARY.md).
 
 ## Why the rules look like this
 

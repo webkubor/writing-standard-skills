@@ -38,7 +38,7 @@ curl -fsSL https://raw.githubusercontent.com/webkubor/writing-standard-skills/ma
 ├─ 不确定从哪下手        → how-to-write（总纲，四步顺序）
 ├─ 需要拼装特定人设/场域  → atomic-matrix（5D 积木矩阵，自由组合）
 ├─ 社交平台内容与说说    → platform-voices（小红书/X/Reddit/掘金/网易云/公众号，附扣分清单）
-├─ 公众号从选题到草稿箱  → wechat-article-flow（流程门禁；风格看 platform-voices，排版数值看 facet）
+├─ 公众号从选题到草稿箱  → wechat-article-flow（流程门禁；风格看 platform-voices，不定义排版数值）
 ├─ 寻找真实接待词/开场白  → scenario-openers（私信接待/神评开场/极客钩子/去AI味）
 ├─ 对亲近之人的日常私聊/提醒
 │                        → life-comms（纯文本短句、提醒三段式、回执、健康守边界、长任务汇报）
@@ -46,7 +46,7 @@ curl -fsSL https://raw.githubusercontent.com/webkubor/writing-standard-skills/ma
 │                        → peer-facing-writing
 ├─ 线上故障通报、事故复盘 → technical-postmortem（时间线白描、5 Whys 机制下钻）
 ├─ 架构方案与技术立项论证 → decision-and-rfc（权衡矩阵、墓碑方案、推翻红线）
-├─ 任务回执、状态与周报条目 → task-reporting（状态一行 + 产物/证据/未决三段）
+├─ 交付审计、交接与周报条目 → task-reporting（状态一行 + 产物/证据/未决三段；对 owner 日常禁用）
 ├─ 告警、通知、成功/失败/阻塞回执 → notification-writing（四要素与送达补偿）
 ├─ Release Note、CHANGELOG、版本说明 → release-notes（五段结构与 SemVer）
 │                          仓库发版要现成正文 → release-notes-tool（识别 GitHub/GitLab，跑脚本生成）
@@ -56,16 +56,16 @@ curl -fsSL https://raw.githubusercontent.com/webkubor/writing-standard-skills/ma
 ├─ 给老板、负责人极简汇报 → executive-briefing（仅限✅已完成/⏸拍板项，选项代价对齐）
 ├─ 分享稿、演讲稿、长文   → talk-text-review（先验姿态）
 │                          出片前再跑 talk-visual-review
-└─ 排版/渲染/出 PDF      → 不在本仓，见 BOUNDARY.md，用 facet
+└─ 排版/渲染/出 PDF      → 不在本仓，见 BOUNDARY.md
 ```
 
-**对上极简与对同侧沟通**：对同侧同事用 `peer-facing-writing`（留余地、给台阶、情境归因）；任务回执按 `task-reporting` 写状态一行与三段证据；给负责人/Owner 汇报在 `task-reporting` 格式上叠加 `executive-briefing` 的 `✅/⏸` 与拍板项。两者场域完全解耦。
+**对上极简与对同侧沟通**：对同侧同事用 `peer-facing-writing`（留余地、给台阶、情境归因）；审计、交付报告与 Agent 交接按 `task-reporting` 写状态一行与三段证据；给负责人/Owner 日常汇报直接用 `executive-briefing`（只报项目成果与上线状态，或互斥拍板项，不套三段证据账本）。两者场域完全解耦。
 
 ## 维护约定
 
 1. **一条规则必须挂一个机制或一个真实案例。** 只写「要礼貌」「要清晰」这种手感的条目不收——无法判断违没违反的规则等于没有。
 2. **案例要带代价数字。** 「通读后揪出 20 处问题，19 处靠通读发现」比「建议通读」有用得多。
-3. **不写排版规范。** 字号、留白、分页阈值属于 facet 的 `docs/design-spec.md`，两处都写必然漂移。
+3. **不写排版规范。** 字号、留白、分页阈值归目标载体或前端设计规范，两处都写必然漂移。
 4. **总纲与分册的关系**：`how-to-write` 是四步骨架，其余是分册展开。改分册里的原则时，检查总纲要不要同步；总纲只收「顺序」和「判据」，不收细则。
 5. **新增 skill 前先答**：它解决的问题在现有分册里有没有位置？没有才新开。
 

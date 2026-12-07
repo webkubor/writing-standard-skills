@@ -136,10 +136,10 @@ curl -fsSL https://raw.githubusercontent.com/webkubor/writing-standard-skills/ma
 
 | 说什么 | 长什么样 | 怎么念 | 在哪写 |
 |---|---|---|---|
-| **writing-standard-skills** | [facet](https://github.com/webkubor/facet) | [voxflow](https://github.com/webkubor/voxflow) | [typora-Bloom-theme](https://github.com/webkubor/typora-Bloom-theme) |
+| **writing-standard-skills** | 目标排版工具 / 设计规范 | [voxflow](https://github.com/webkubor/voxflow) | [typora-Bloom-theme](https://github.com/webkubor/typora-Bloom-theme) |
 | 结构 · 语气 · 归属 | 字阶 · 留白 · 分页 · 渲染 | 声音设计 · 戏感 · 停顿 | 编辑器环境 |
 
-一句话判归属：「该说什么、先说哪句、这话得罪人吗」→ 本仓；「字号多大、留多少白」→ facet；「这句怎么念」→ voxflow。完整分工见 [BOUNDARY.md](BOUNDARY.md)。
+一句话判归属：「该说什么、先说哪句、这话得罪人吗」→ 本仓；「字号多大、留多少白」→ 目标排版工具（不进本仓）；「这句怎么念」→ voxflow。完整分工见 [BOUNDARY.md](BOUNDARY.md)。
 
 ## 为什么规则长这样
 
