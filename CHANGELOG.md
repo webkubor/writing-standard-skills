@@ -5,6 +5,7 @@
 ## [Unreleased]
 
 ### 新增特性
+- `platform-voices` 1.1.0：新增「产品宣发说说」跨平台骨架（动笔前先盘已发布功能、问真实痛点，痛点与解法逐条对应）、微信视频号一节（链接点不开、封面自选、评论置顶补充）、各平台发布后改稿窗口表（X 付费账号 1 小时内可编辑，视频号描述只能改 20 字）。来源：一次开源工具宣发被作者纠正「只说做了个东西，没说解决什么」，视频号已发后无法整段改描述。
 - 新增 **常驻身份内核** `identity/kernel.md`：语言（中文）、说人话、持续推进（A/B/C 停手）、脾气档案、技能路由五块，单一真源，60 行硬上限。
 - `install.sh` 新增幂等写入：把内核以 `<!-- wss-kernel:begin/end -->` 标记块写进 Claude Code / Codex / Hermes / OpenCode 的常驻配置，块外内容不动，首次写入留 `.bak-wss-kernel` 备份。
 - 新增 `scripts/check-kernel-sync.mjs`（`npm run check:kernel`）：校验四端内核块与真源一致，CI 下缺文件跳过、漂移报错。

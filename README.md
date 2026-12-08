@@ -69,7 +69,7 @@
 | **[technical-postmortem](skills/technical-postmortem/)** | 严肃事故复盘与故障通报：时间线白描、5 Whys 机制下钻、物理防复发措施 | 线上故障、服务中断、负面公关通报时 |
 | **[decision-and-rfc](skills/decision-and-rfc/)** | 架构决策（ADR）与技术提案：本质矛盾量化、代价显式化、墓碑方案、推翻红线 | 架构评审、技术选型论证、重构立项时 |
 | **[executive-briefing](skills/executive-briefing/)** | 对负责人极简汇报：仅限【✅已完成】/【⏸拍板项】，互斥选项代价对齐 | 给老板、业务决策者与 Owner 汇报时 |
-| **[platform-voices](skills/platform-voices/)** | 全平台表达风格分册：小红书/X/Reddit/掘金/网易云/GitHub/公众号，附说说扣分清单 | 针对特定平台的受众心智发帖与创作时 |
+| **[platform-voices](skills/platform-voices/)** | 全平台表达风格分册：小红书/X/Reddit/掘金/网易云/GitHub/公众号/视频号，附说说扣分清单、产品宣发骨架与改稿窗口 | 针对特定平台的受众心智发帖与创作时 |
 | **[wechat-article-flow](skills/wechat-article-flow/)** | 公众号图文生产流程：选题拷问 → 文体骨架 → 标题判据 → 正文 → 配图与排版交接 → 合规自查 → 交付门禁 | 公众号从选题到草稿箱的完整流程，需要逐步确认与发布门禁时 |
 | **[scenario-openers](skills/scenario-openers/)** | 场景接待词、破冰与去 AI 味真实表达规范 | 客诉安抚、私信接待、神评开场、彻底消除 AI 论文腔 |
 | **[life-comms](skills/life-comms/)** | 生活类回复统一规范：纯文本零排版、短句口语 3-5 行、提醒三段式、回执、健康守边界、长任务汇报 | 跟家人、伴侣、亲近的人日常说话、发提醒、回执、关心问候时 |
