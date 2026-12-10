@@ -58,7 +58,7 @@ Reference doc (**not a skill, never auto-triggered** — read it when you need i
 
 | Doc | Contents |
 |---|---|
-| **[atomic-matrix.md](skills/atomic-matrix.md)** | The [5D Atomic Expression Matrix](skills/atomic-matrix.md): compose custom [Who]×[Where]×[Scenario]×[Tone]×[Opener] blocks |
+| **[atomic-matrix.md](skills/atomic-matrix.md)** | The [6D Atomic Expression Matrix](skills/atomic-matrix.md): compose custom [Who]×[Relationship]×[Where]×[Scenario]×[Tone]×[Opener] blocks |
 
 ### Automated Anti-AI Linter
 

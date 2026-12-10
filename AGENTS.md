@@ -36,7 +36,7 @@ curl -fsSL https://raw.githubusercontent.com/webkubor/writing-standard-skills/ma
 ```
 要写的是给别人看的文字
 ├─ 不确定从哪下手        → how-to-write（总纲，四步顺序）
-├─ 需要拼装特定人设/场域  → atomic-matrix（5D 积木矩阵，自由组合）
+├─ 需要拼装特定人设/场域  → atomic-matrix（6D 积木矩阵：含人际关系，自由组合）
 ├─ 社交平台内容与说说    → platform-voices（小红书/X/Reddit/掘金/网易云/公众号/视频号，附扣分清单；产品宣发先盘功能、问痛点）
 ├─ 公众号从选题到草稿箱  → wechat-article-flow（流程门禁；风格看 platform-voices，不定义排版数值）
 ├─ 寻找真实接待词/开场白  → scenario-openers（私信接待/神评开场/极客钩子/去AI味）

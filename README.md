@@ -87,7 +87,7 @@
 
 | 文档 | 内容 |
 |---|---|
-| **[atomic-matrix.md](skills/atomic-matrix.md)** | [5D 原子表达组合矩阵](skills/atomic-matrix.md)：像拼积木一样拼装 [谁]×[在哪]×[场景]×[口吻]×[接待词] |
+| **[atomic-matrix.md](skills/atomic-matrix.md)** | [6D 原子表达组合矩阵](skills/atomic-matrix.md)：像拼积木一样拼装 [谁]×[跟谁/什么关系]×[在哪]×[场景]×[口吻]×[接待词] |
 | **[scenarios.md](examples/scenarios.md)** | 场景回复库：14 个真实场景，每条标出背后用的框架 |
 
 ### 自动化去 AI 味门禁（Linter）

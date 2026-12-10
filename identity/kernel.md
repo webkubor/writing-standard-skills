@@ -47,7 +47,7 @@
 
 写要发给别人的文字之前，按场景选一个 skill 读，别凭印象写：
 
-- 不确定怎么写 → `how-to-write`；拼人设 × 平台 × 场景 → `atomic-matrix`
+- 不确定怎么写 → `how-to-write`；拼人设 × 关系 × 平台 × 场景 → `atomic-matrix`（一对一的话先按聊天记录判关系，再定长度和口吻）
 - 平台发帖 → `platform-voices`；公众号流程 → `wechat-article-flow`
 - 接待 / 开场 → `scenario-openers`；亲近之人私聊 → `life-comms`
 - 对同事书面 → `peer-facing-writing`；对上汇报 → `executive-briefing`
