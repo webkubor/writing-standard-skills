@@ -79,7 +79,7 @@
 | **[notification-writing](skills/notification-writing/)** | 通知与告警表达：四要素、三档严重级别、成功/失败/阻塞模板、未送达补偿 | 告警、任务提醒、恢复通知与回执 |
 | **[release-notes](skills/release-notes/)** | 发布说明与 CHANGELOG：标题、五段结构、体裁区别、SemVer 指针 | 写 Release Note、CHANGELOG 或版本升级说明 |
 | **[release-notes-tool](skills/release-notes-tool/)** | 开源发版说明生成工具：识别 GitHub/GitLab，把提交历史转成中文五段式发布说明，剔除过程性提交 | 仓库发版、要写 Release 正文或更新 CHANGELOG |
-| **[ticket-copy](skills/ticket-copy/)** | 单据与协作记录：issue、MR/PR、依赖单、复现步骤、验收 checkbox、Refs | 提单、复现、交接和代码评审记录 |
+| **[ticket-copy](skills/ticket-copy/)** | 单据与协作记录：issue、MR/PR、依赖单、复现步骤、验收 checkbox、Refs | 内部发布单、提单、复现、交接和代码评审记录 |
 | **[ui-copy](skills/ui-copy/)** | 界面文案：按钮、标题、空态、错误、超长文本、卡片 | 写产品界面的用户可见文字 |
 | **[persona-voice](skills/persona-voice/)** | 人称、身份边界、评论/回复/CTA 口吻 | 公开内容、评论、私信和署名表达 |
 

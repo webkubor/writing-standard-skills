@@ -1,6 +1,6 @@
 {
   "name": "writing-standard-skills",
-  "version": "2.6.0",
+  "version": "2.7.0",
   "repository": "https://github.com/webkubor/writing-standard-skills.git",
   "ref": "main",
   "install_url": "https://raw.githubusercontent.com/webkubor/writing-standard-skills/main/install-remote.sh",

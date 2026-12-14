@@ -50,7 +50,7 @@ The directory name is the trigger name — that is what your agent matches on.
 | **[notification-writing](skills/notification-writing/)** | Notification and alert writing: four elements, severity, success/failure/blocked templates and delivery fallback | Alerts, reminders, recovery notices and receipts |
 | **[release-notes](skills/release-notes/)** | Release Note and CHANGELOG writing: title, five sections, genre distinction and SemVer pointers | Writing release notes, CHANGELOG entries or upgrade guidance |
 | **[release-notes-tool](skills/release-notes-tool/)** | Open-source release note generator: detects GitHub/GitLab, turns commit history into a Chinese five-section release note, drops process-only commits | Shipping a release, writing a Release body or updating CHANGELOG |
-| **[ticket-copy](skills/ticket-copy/)** | Ticket and collaboration copy: issue, MR/PR, dependency ticket, reproduction, acceptance checkboxes and Refs | Filing, reproducing, handing off and reviewing code work |
+| **[ticket-copy](skills/ticket-copy/)** | Ticket and collaboration copy: issue, MR/PR, dependency ticket, reproduction, acceptance checkboxes and Refs | Internal release checklists, issue reports, handoffs and code reviews |
 | **[ui-copy](skills/ui-copy/)** | Interface copy: buttons, headings, empty states, errors, long text and cards | Writing user-visible product interface text |
 | **[persona-voice](skills/persona-voice/)** | Person, identity boundaries and comment/reply/CTA voice | Public content, comments, direct replies and attribution |
 
