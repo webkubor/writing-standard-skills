@@ -41,11 +41,11 @@
 
 | 层 | 内容 | 加载方式 |
 |---|---|---|
-| **常驻内核** [`identity/kernel.md`](identity/kernel.md) | 语言、说人话、持续推进、脾气、对话红线、技能路由 | 每轮都在；`install.sh` 写进四个 Agent 的常驻配置 |
+| **常驻内核** [`identity/kernel.md`](identity/kernel.md) | 语言、说人话、持续推进、脾气、对话红线、技能路由 | 每轮都在；`install.sh` 写进五个 Agent 的常驻配置 |
 | **理论后盾** [`identity/dialogue-foundations.md`](identity/dialogue-foundations.md) | 非暴力沟通、Grice 四条准则、言语行为理论 | 按需查阅，不常驻 |
 | **按需技能** `skills/` | 19 个具体文体的写法与判据 | 写东西前按场景选一个读 |
 
-内核设 60 行硬上限——常驻内容一长，每轮 token 就被吃掉；细则留在后盾和 skill 里。改内核后重跑 `./install.sh` 四端同时生效，`npm run check:kernel` 校验漂移（标记块由脚本独占，别手改）。
+内核设 60 行硬上限——常驻内容一长，每轮 token 就被吃掉；细则留在后盾和 skill 里。改内核后重跑 `./install.sh` 五端同时生效，`npm run check:kernel` 校验漂移（标记块由脚本独占，别手改）。
 
 ## 场景长什么样
 
@@ -97,7 +97,7 @@
 ```bash
 node scripts/lint-writing.mjs skills/   # 本地自检
 npm test                                # lint + release-notes + 内核约束
-npm run check:kernel                    # 校验四端常驻内核没漂移
+npm run check:kernel                    # 校验五端常驻内核没漂移
 npm run check:version                   # 版本自检
 npm run check:version:remote            # 再查 GitHub 清单，落后给升级提示
 ```

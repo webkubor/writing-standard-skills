@@ -16,7 +16,7 @@ curl -fsSL https://raw.githubusercontent.com/webkubor/writing-standard-skills/ma
 
 `install.sh` 默认安装到九个运行时：`~/.agents/skills`、`~/.claude/skills`、`~/.codex/skills`、`~/.cursor/skills`、`~/.config/opencode/skills`、`~/.gemini/config/skills`、`~/.dsh/skills`、`~/.config/magpie/library/skills`、`~/.hermes/skills`，另含 `~/.hermes/profiles/*/skills` 下每个 profile。全部软链接直连，改源码实时生效。
 
-常驻内核另外写进四个 Agent 的常驻配置：Claude Code `~/.claude/CLAUDE.md`、Codex `~/.codex/AGENTS.md`、Hermes `~/.hermes/SOUL.md`、OpenCode `~/.config/opencode/AGENTS.md`。
+常驻内核另外写进五个 Agent 的常驻配置：Claude Code `~/.claude/CLAUDE.md`、Codex `~/.codex/AGENTS.md`、Hermes `~/.hermes/SOUL.md`、OpenCode `~/.config/opencode/AGENTS.md`、DSH `~/.dsh/AGENTS.md`。
 
 
 ## 常驻内核（identity/kernel.md）
@@ -25,7 +25,7 @@ curl -fsSL https://raw.githubusercontent.com/webkubor/writing-standard-skills/ma
 它和 `skills/` 的分工是：内核每轮在场，技能按需加载。内核有 60 行硬上限，别把分册细则塞进去。
 
 - 改内核 → 改 `identity/kernel.md`，**不要手改各 Agent 配置里的标记块**。
-- 改完跑 `./install.sh` 写回四端（Claude / Codex / Hermes / OpenCode），再跑 `npm run check:kernel` 核对。
+- 改完跑 `./install.sh` 写回五端（Claude / Codex / Hermes / OpenCode / DSH），再跑 `npm run check:kernel` 核对。
 - `install.sh` 首次写入会在目标文件旁留 `.bak-wss-kernel`，块外内容一概不动。
 - 内核只留压缩操作口；理论出处在 `identity/dialogue-foundations.md`（非暴力沟通 / Grice 四条 / 言语行为理论），按需读，不常驻。
 

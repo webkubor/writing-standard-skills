@@ -194,6 +194,7 @@ upsert_kernel "${HOME}/.claude/CLAUDE.md" "Claude Code (~/.claude/CLAUDE.md)"
 upsert_kernel "${HOME}/.codex/AGENTS.md" "Codex (~/.codex/AGENTS.md)"
 upsert_kernel "${HOME}/.hermes/SOUL.md" "Hermes (~/.hermes/SOUL.md)"
 upsert_kernel "${HOME}/.config/opencode/AGENTS.md" "OpenCode (~/.config/opencode/AGENTS.md)"
+upsert_kernel "${HOME}/.dsh/AGENTS.md" "DSH (~/.dsh/AGENTS.md)"
 
 # 5.1 版本自检提示：装完就告诉用户本地版本是否和清单一致、是否落后远端
 if [ -f "${SCRIPT_DIR}/scripts/check-version.mjs" ] && command -v node >/dev/null 2>&1; then

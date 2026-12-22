@@ -28,7 +28,7 @@ if (source.includes(BEGIN) || source.includes(END)) {
 }
 
 // --ci：只校验真源（CI runner 上没有各 Agent 的常驻配置）。
-// 本地不带参数：校验四端是否安装且与真源一致。
+// 本地不带参数：校验各端是否安装且与真源一致。
 const sourceOnly = Boolean(process.env.CI) || process.argv.includes('--ci');
 if (sourceOnly) {
   console.log(`✓ 内核真源 ${lineCount} 行，约束通过（CI 模式只验真源）。`);
@@ -40,6 +40,7 @@ const targets = [
   ['Codex', join(homedir(), '.codex/AGENTS.md')],
   ['Hermes', join(homedir(), '.hermes/SOUL.md')],
   ['OpenCode', join(homedir(), '.config/opencode/AGENTS.md')],
+  ['DSH', join(homedir(), '.dsh/AGENTS.md')],
 ];
 
 let failed = 0;
